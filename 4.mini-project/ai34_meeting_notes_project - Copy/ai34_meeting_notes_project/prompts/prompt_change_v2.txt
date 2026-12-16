@@ -1,0 +1,3 @@
+PROMPT CHANGE (VERSION 2) — Use this addition when testing the original meeting analysis prompt:
+
+Before creating an action item, verify that the notes contain a clear action verb or commitment (for example: prepare, send, review, investigate, confirm, complete, or schedule) and identify the deliverable. A topic merely discussed is not an action item. Do not convert a question, suggestion, or status update into a task unless the notes record agreement or an assigned commitment. Keep all owner, date, and priority validation rules from the original prompt unchanged.
